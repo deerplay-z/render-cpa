@@ -1,0 +1,24 @@
+host: "0.0.0.0"
+port: 8317
+
+remote-management:
+  allow-remote: true
+  secret-key: "codex123456"
+  disable-control-panel: false
+
+auth-dir: "/tmp/cpa-auth"
+
+api-keys:
+  - "sk-render-cpa-key"
+
+debug: false
+usage-statistics-enabled: true
+request-retry: 3
+max-retry-credentials: 0
+
+routing:
+  strategy: "round-robin"
+
+quota-exceeded:
+  switch-project: true
+  switch-preview-model: true
